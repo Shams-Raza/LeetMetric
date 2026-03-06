@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LeetMetric Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <header>
+        <h1 id="logo">LeetMetric</h1>
+        <button id="theme-toggle">🌙</button>
+    </header>
+
+    <div class="search-card">
+        <input type="text" id="user-input" placeholder="Enter LeetCode Username">
+        <button id="search-btn">Search</button>
+    </div>
+
+    <p id="error-msg"></p>
+
+    <div class="dashboard hidden" >
+
+        <div class="profile-card">
+            <img id="user-avatar" src="">
+            <h2 id="user-name"></h2>
+            <p id="user-ranking"></p>
+            <p id="total-solved"></p>
+        </div>
+
+        <div class="progress-section">
+
+            <div class="progress-card">
+                <div class="circle easy-progress">
+                    <span id="easy-label">0</span>
+                </div>
+                <p id="logo">Easy</p>
+            </div>
+
+            <div class="progress-card">
+                <div class="circle medium-progress">
+                    <span id="medium-label">0</span>
+                </div>
+                <p id="logo">Medium</p>
+            </div>
+
+            <div class="progress-card">
+                <div class="circle hard-progress">
+                    <span id="hard-label">0</span>
+                </div>
+                <p id="logo">Hard</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

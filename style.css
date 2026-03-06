@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #eef2f7;   /* soft bluish gray */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #1e293b;
+}
+
+.app {
+    width: 90%;
+    max-width: 750px;   /* smaller dashboard */
+    background: #f8fafc;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    transition: 0.3s ease;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #334155;
+}
+
+header button {
+    background: #e2e8f0;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* SEARCH */
+
+.search-card {
+    display: flex;
+    gap: 8px;
+}
+
+.search-card input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    font-size: 14px;
+}
+
+.search-card input:focus {
+    border-color: #3b82f6;
+}
+
+.search-card button {
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-card button:hover {
+    background: #2563eb;
+}
+
+#error-msg {
+    margin-top: 8px;
+    color: #dc2626;
+    font-size: 13px;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    animation: fadeIn 0.4s ease;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(8px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+/* PROFILE */
+
+.profile-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+.profile-card img {
+    width: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.profile-card h2 {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.profile-card p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* PROGRESS */
+
+.progress-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.progress-card {
+    text-align: center;
+}
+
+.circle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    background: conic-gradient(#e2e8f0 0%, #e2e8f0 100%);
+    transition: 0.8s ease;
+}
+
+/* Soft Professional Colors */
+
+.easy-progress {
+    color: #22c55e;   /* soft green */
+}
+
+.medium-progress {
+    color: #f59e0b;   /* soft amber */
+}
+
+.hard-progress {
+    color: #ef4444;   /* soft red */
+}
+
+/* DARK MODE */
+
+.dark-mode {
+    background: #1e293b;
+    color: #f1f5f9;
+}
+
+.dark-mode #logo {
+    color: #cbd5e1;
+}
+.dark-mode .app {
+    background: #334155;
+    
+}
+
+.dark-mode .profile-card {
+    background: #1e293b;
+    border-color: #475569;
+}
+
+.dark-mode .search-card input {
+    background: #1e293b;
+    border-color: #475569;
+    color: white;
+}
